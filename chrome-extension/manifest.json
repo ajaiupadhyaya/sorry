@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Outreach – Add to Dashboard",
+  "version": "1.0.0",
+  "description": "One-click save LinkedIn profiles to your Smart Outreach Dashboard",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": ["https://www.linkedin.com/*", "http://localhost:8000/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.linkedin.com/in/*"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Configure Smart Outreach"
+  }
+}

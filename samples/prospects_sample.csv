@@ -1,0 +1,6 @@
+company,company_domain,sector,desired_role,full_name,first_name,last_name,email,linkedin_url,custom_tags
+Acme Corp,acme.com,Technology,Engineering Manager,Jane Smith,Jane,Smith,jane@acme.com,https://linkedin.com/in/janesmith,"tech,engineering"
+Beta Inc,betainc.io,SaaS,Sales Director,John Doe,John,Doe,,https://linkedin.com/in/johndoe,"saas,sales"
+Gamma LLC,gammallc.com,Fintech,VP Product,,,,"",https://linkedin.com/in/maryj,"fintech,product"
+Delta Co,deltaco.com,Healthcare,Head of Design,,,,,
+Epsilon GmbH,epsilon.de,AI/ML,CTO,,,,,"ai,leadership"

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { width: 320px; padding: 16px; font-family: system-ui; font-size: 13px; }
+    h2 { margin: 0 0 12px; font-size: 14px; }
+    label { display: block; margin-bottom: 4px; font-weight: 500; }
+    input { width: 100%; padding: 8px; margin-bottom: 12px; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box; }
+    button { width: 100%; padding: 10px; background: #0a0a0a; color: white; border: none; border-radius: 6px; cursor: pointer; }
+    button:hover { background: #333; }
+    .hint { font-size: 11px; color: #666; margin-bottom: 12px; }
+  </style>
+</head>
+<body>
+  <h2>Smart Outreach</h2>
+  <p class="hint">Set your API URL (e.g. http://localhost:8000) and paste your token from Settings.</p>
+  <label>API URL</label>
+  <input type="text" id="apiUrl" placeholder="http://localhost:8000">
+  <label>API Token (Bearer)</label>
+  <input type="password" id="token" placeholder="eyJ...">
+  <button id="save">Save</button>
+</body>
+<script src="popup.js"></script>
+</html>
